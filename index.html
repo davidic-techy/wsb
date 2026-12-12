@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WSB Supermarket — Groceries delivered across Ibadan</title>
+  <meta name="description" content="Shop fresh produce, pantry staples, toiletries and household essentials from WSB Supermarket, delivered to your door in Ibadan.">
+  <meta name="theme-color" content="#14432a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314432a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='24' fill='%23fff' text-anchor='middle'%3EWSB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Announcement bar -->
+<div class="announce">
+  <div class="wrap announce-in">
+    <p>Free delivery on orders over ₦30,000. Order before 2pm for delivery today.</p>
+    <a href="#delivery">See delivery areas</a>
+  </div>
+</div>
+
+<!-- Main navigation -->
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#/" aria-label="WSB Supermarket, home">
+      <span class="brand-mark">WSB</span><span class="brand-word">Supermarket</span>
+    </a>
+    <form class="search" role="search" id="nav-search">
+      <label class="sr" for="nav-q">Search groceries</label>
+      <input id="nav-q" name="q" type="search" placeholder="Search rice, eggs, tomatoes…" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+      <ul class="suggest" id="nav-suggest" role="listbox" hidden></ul>
+    </form>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#/shop">Shop all</a>
+      <a href="#offers">Offers</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" id="account-btn" aria-label="Your account">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="icon-label" id="account-label">Account</span>
+      </button>
+      <button class="cart-btn" type="button" id="cart-btn" aria-label="Open cart, 0 items">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span class="cart-total" id="cart-total-btn">₦0</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============ HOME ============ -->
+<div class="view" data-view="home">
+
+  <!-- Hero: the receipt on the market -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="assets/img/hero-market.jpg" width="1920" height="1303" alt="A busy tomato market seen from above, baskets of tomatoes between the stalls">
+    </div>
+    <div class="receipt hero-receipt" data-tear="both">
+      <h1 id="hero-title">Your market, <span class="nowrap">delivered.</span></h1>
+      <p class="hero-lead">Fresh produce, pantry staples and household essentials at shelf prices, brought to your door anywhere in Ibadan.</p>
+      <div class="slot-check">
+        <label for="hero-zone">Deliver to</label>
+        <select id="hero-zone" class="select"></select>
+        <p class="slot-out" id="hero-slot" aria-live="polite"></p>
+      </div>
+      <a class="btn btn-primary btn-wide" href="#/shop">Start shopping</a>
+      <div class="r-dots" aria-hidden="true"></div>
+      <h2 class="r-head">This week at WSB</h2>
+      <ul class="r-lines" id="hero-lines"></ul>
+      <div class="r-dots" aria-hidden="true"></div>
+      <p class="r-store"><strong>WSB Supermarket</strong><br>Bodija · Ring Road · Akobo · Open 7am–10pm</p>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="aisles section" id="aisles" aria-labelledby="aisles-title">
+    <div class="wrap aisles-grid">
+      <div class="aisles-copy">
+        <h2 id="aisles-title" class="h-sec" data-reveal>Shop by aisle</h2>
+        <p class="sec-lead" data-reveal>The same nine aisles as our stores. Pick one to see everything on its shelves.</p>
+        <ul class="aisle-list" id="aisle-list"></ul>
+      </div>
+      <figure class="aisle-fig" data-reveal>
+        <img id="aisle-img" src="assets/img/tomatoes-close.jpg" width="1280" height="853" alt="" loading="lazy">
+        <figcaption id="aisle-cap">Tomatoes, peppers, yam, plantain and greens</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Popular products -->
+  <section class="section popular" id="popular" aria-labelledby="popular-title">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 id="popular-title" class="h-sec" data-reveal>Popular this week</h2>
+        <div class="chips" role="tablist" aria-label="Filter popular products" id="popular-tabs" data-reveal></div>
+      </div>
+      <ul class="grid products" id="popular-grid"></ul>
+      <p class="sec-more"><a class="link-arrow" href="#/shop">See all groceries</a></p>
+    </div>
+  </section>
+
+  <!-- Promotional banners -->
+  <section class="section promos" aria-labelledby="promo-title">
+    <div class="wrap promo-grid">
+      <article class="promo promo-box">
+        <div class="promo-copy">
+          <h2 id="promo-title" class="h-promo" data-reveal>Market box</h2>
+          <p data-reveal>Tomatoes, tatashe, red onions, ripe plantain, a yam tuber and two bunches of ugwu. Enough for a family of four for the week.</p>
+          <p class="promo-price" data-reveal><strong>₦18,500</strong> <s>₦22,400</s></p>
+          <button class="btn btn-light" type="button" data-add="market-box" data-reveal>Add the box to cart</button>
+        </div>
+        <img src="assets/img/tomato-stall.jpg" width="1280" height="853" alt="Market stall stacked with tomatoes and peppers" loading="lazy">
+      </article>
+      <article class="promo promo-pantry">
+        <img src="assets/img/palm-oil.jpg" width="1280" height="960" alt="A bowl of red palm oil" loading="lazy">
+        <div class="promo-copy">
+          <h2 class="h-promo" data-reveal>Pantry week</h2>
+          <p data-reveal>Rice, palm oil, yam and more, marked down until Sunday 20 December.</p>
+          <a class="btn btn-primary" href="#/shop?offers=1" data-reveal>Shop the offers</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Best sellers: the till's price list -->
+  <section class="section best" id="best" aria-labelledby="best-title">
+    <div class="wrap best-grid">
+      <div class="sheet" data-tear="both">
+        <h2 id="best-title" class="sheet-title" data-reveal>Best sellers</h2>
+        <p class="sheet-sub" data-reveal>What Ibadan puts in the basket most often.</p>
+        <div id="best-list"></div>
+      </div>
+      <figure class="best-fig" data-reveal>
+        <img src="assets/img/yam.jpg" width="1280" height="960" alt="Yam tubers stacked on a white table at a market" loading="lazy">
+        <figcaption>Yam tubers, chosen one by one at the market each morning. <a href="#/shop?aisle=fresh">Shop fresh produce</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Special offers: coupons along the edge -->
+  <section class="offers" id="offers" aria-labelledby="offers-title">
+    <img class="offers-photo" src="assets/img/dodo.jpg" width="1280" height="960" alt="A plate of fried ripe plantain" loading="lazy">
+    <div class="offers-copy wrap">
+      <div class="offers-text">
+        <h2 id="offers-title" class="h-sec" data-reveal>Special offers</h2>
+        <p data-reveal>Cut-out-and-keep prices on the things you buy every week. Every coupon runs until Sunday 20 December and comes off at the till, no code needed.</p>
+        <p data-reveal><a class="link-arrow light" href="#/shop?offers=1">See every offer</a></p>
+      </div>
+    </div>
+    <ul class="slips" id="slips"></ul>
+  </section>
+
+  <!-- Benefits and delivery -->
+  <section class="section delivery" id="delivery" aria-labelledby="delivery-title">
+    <div class="wrap delivery-grid">
+      <div class="delivery-copy">
+        <h2 id="delivery-title" class="h-sec" data-reveal>From our shelves to your door</h2>
+        <div class="benefit" data-reveal>
+          <h3>Picked like you would pick it</h3>
+          <p>Our shoppers choose fresh produce and meat by hand from the same shelves as our stores, and swap anything that isn't right before it leaves.</p>
+        </div>
+        <div class="benefit" data-reveal>
+          <h3>Same day, in a two-hour slot</h3>
+          <p>Order before 2pm and choose a slot this afternoon or evening. Chilled and frozen items travel in insulated bags.</p>
+        </div>
+        <div class="benefit" data-reveal>
+          <h3>Pay the way that suits you</h3>
+          <p>Card, bank transfer or pay on delivery. Shelf prices online, with no service charge added.</p>
+        </div>
+      </div>
+      <div class="delivery-side" data-reveal>
+        <img src="assets/img/greens.jpg" width="1280" height="960" alt="A bunch of fresh green ugwu leaves" loading="lazy">
+        <h3 class="zones-title">Delivery areas and fees</h3>
+        <ul class="zones r-lines" id="zone-rows"></ul>
+        <p class="note">Free on orders over ₦30,000. Not listed? <button type="button" class="text-btn" data-info="contact">Ask us</button>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="news" id="newsletter" aria-labelledby="news-title">
+    <div class="wrap news-grid">
+      <p class="news-side" data-reveal>Every Thursday we send next week's offers before they reach the shelves, with one recipe that uses them. No other mail.</p>
+      <div class="news-card receipt" data-tear="top">
+        <h2 id="news-title" class="h-card">Get the offers first</h2>
+        <p>Join and get ₦2,000 off your first order over ₦15,000.</p>
+        <form id="news-form" novalidate>
+          <label class="sr" for="news-email">Email address</label>
+          <input id="news-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" aria-describedby="news-msg" required>
+          <button class="btn btn-primary btn-bar" type="submit">Subscribe</button>
+          <p class="form-msg" id="news-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ SHOP / CATALOGUE ============ -->
+<div class="view" data-view="shop" hidden>
+  <section class="shop wrap" aria-labelledby="shop-title">
+    <div class="shop-head">
+      <h1 id="shop-title" class="h-sec">All groceries</h1>
+      <p class="shop-count" id="shop-count" aria-live="polite"></p>
+    </div>
+    <div class="shop-bar">
+      <div class="shop-search">
+        <label class="sr" for="shop-q">Search the catalogue</label>
+        <input id="shop-q" type="search" placeholder="Search the catalogue" autocomplete="off">
+      </div>
+      <button class="btn btn-ghost filter-toggle" type="button" id="filter-toggle" aria-expanded="false" aria-controls="filters">Filters</button>
+      <label class="sort">
+        <span>Sort by</span>
+        <select id="shop-sort" class="select">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price, low to high</option>
+          <option value="price-desc">Price, high to low</option>
+          <option value="saving">Biggest saving</option>
+          <option value="name">Name, A to Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="shop-body">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <fieldset>
+          <legend>Aisle</legend>
+          <div id="filter-aisles"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Price</legend>
+          <div id="filter-price"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Offers</legend>
+          <label class="check"><input type="checkbox" id="filter-offers"> <span>On offer only</span></label>
+        </fieldset>
+        <button class="text-btn" type="button" id="filter-clear">Clear all filters</button>
+      </aside>
+      <div class="shop-results">
+        <ul class="grid products shop-grid" id="shop-grid"></ul>
+        <div class="empty" id="shop-empty" hidden>
+          <h2 class="h-card">Nothing matches that yet</h2>
+          <p>Try a different word, or clear the filters to see the whole catalogue.</p>
+          <button class="btn btn-primary" type="button" id="empty-clear">Clear search and filters</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CHECKOUT ============ -->
+<div class="view" data-view="checkout" hidden>
+  <section class="checkout wrap" aria-labelledby="co-title">
+    <p class="back"><a class="link-back" href="#/shop">Continue shopping</a></p>
+    <h1 id="co-title" class="h-sec">Checkout</h1>
+    <div class="co-grid">
+      <form class="co-form" id="co-form" novalidate>
+        <fieldset class="co-step">
+          <legend>Your details</legend>
+          <div class="field-row">
+            <div class="field"><label for="co-name">Full name</label><input id="co-name" name="name" autocomplete="name" required aria-describedby="co-name-err"><p class="err" id="co-name-err"></p></div>
+            <div class="field"><label for="co-phone">Phone number</label><input id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="0803 123 4567" required aria-describedby="co-phone-hint co-phone-err"><p class="hint" id="co-phone-hint">Our rider will call this number on arrival.</p><p class="err" id="co-phone-err"></p></div>
+          </div>
+          <div class="field"><label for="co-email">Email <span class="opt">(for your receipt, optional)</span></label><input id="co-email" name="email" type="email" autocomplete="email" aria-describedby="co-email-err"><p class="err" id="co-email-err"></p></div>
+        </fieldset>
+
+        <fieldset class="co-step">
+          <legend>Delivery address</legend>
+          <div class="field"><label for="co-address">Street address</label><input id="co-address" name="address" autocomplete="street-address" placeholder="House number and street" required aria-describedby="co-address-err"><p class="err" id="co-address-err"></p></div>
+          <div class="field-row">
+            <div class="field"><label for="co-zone">Area</label><select id="co-zone" name="zone" class="select" required aria-describedby="co-zone-err"></select><p class="err" id="co-zone-err"></p></div>
+            <div class="field"><label for="co-landmark">Nearest landmark <span class="opt">(optional)</span></label><input id="co-landmark" name="landmark" placeholder="e.g. opposite the filling station"></div>
+          </div>
+          <div class="field"><label for="co-notes">Notes for the rider <span class="opt">(optional)</span></label><textarea id="co-notes" name="notes" rows="2" placeholder="Gate code, which door, who to hand it to"></textarea></div>
+        </fieldset>
+
+        <fieldset class="co-step">
+          <legend>Delivery slot</legend>
+          <p class="hint" id="slot-day"></p>
+          <div class="slots" id="co-slots" role="radiogroup" aria-describedby="slot-day co-slot-err"></div>
+          <p class="err" id="co-slot-err"></p>
+        </fieldset>
+
+        <fieldset class="co-step">
+          <legend>Payment</legend>
+          <div class="pay">
+            <label class="pay-opt"><input type="radio" name="pay" value="delivery" checked> <span><strong>Pay on delivery</strong><br>Card or transfer to the rider when your order arrives.</span></label>
+            <label class="pay-opt"><input type="radio" name="pay" value="transfer"> <span><strong>Bank transfer</strong><br>We show our account details after you place the order.</span></label>
+            <label class="pay-opt"><input type="radio" name="pay" value="card"> <span><strong>Card online</strong><br>You'll pay on a secure payment page after placing the order.</span></label>
+          </div>
+        </fieldset>
+
+        <button class="btn btn-primary btn-bar" type="submit" id="co-submit">Place order</button>
+        <p class="hint center">This is a design prototype: no order is sent and no payment is taken.</p>
+      </form>
+
+      <aside class="co-summary receipt" data-tear="bottom" aria-labelledby="sum-title">
+        <h2 id="sum-title" class="h-card">Order summary</h2>
+        <ul class="sum-lines" id="sum-lines"></ul>
+        <div class="r-dots" aria-hidden="true"></div>
+        <dl class="totals" id="sum-totals"></dl>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ORDER CONFIRMATION ============ -->
+<div class="view" data-view="order" hidden>
+  <section class="order wrap" aria-labelledby="order-title">
+    <div class="receipt order-receipt" data-tear="both" id="order-receipt">
+      <h1 id="order-title" class="h-card">Thank you, your order is in.</h1>
+      <div id="order-body"></div>
+      <p class="r-store" style="margin-bottom:28px"><strong>WSB Supermarket</strong><br>Online order · Old Bodija, Ibadan</p>
+      <a class="btn btn-primary btn-bar" href="#/shop">Back to the shop</a>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<!-- Footer: the back of the receipt -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="foot-card" data-tear="top">
+      <div class="foot-msg">
+        <p class="foot-sign">Thank you for shopping at WSB.</p>
+        <p>Questions about an order, a missing item or a delivery? Our team answers every day from 7am to 10pm.</p>
+        <div class="foot-links">
+          <div>
+            <h2>Shop</h2>
+            <ul>
+              <li><a href="#/shop">All groceries</a></li>
+              <li><a href="#offers">Special offers</a></li>
+              <li><a href="#/shop?aisle=fresh">Fresh produce</a></li>
+              <li><a href="#/shop?aisle=pantry">Pantry and grains</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Help</h2>
+            <ul>
+              <li><button type="button" class="text-btn" data-info="delivery">Delivery</button></li>
+              <li><button type="button" class="text-btn" data-info="returns">Returns and refunds</button></li>
+              <li><button type="button" class="text-btn" data-info="faq">Questions</button></li>
+              <li><button type="button" class="text-btn" data-info="contact">Contact us</button></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Policies</h2>
+            <ul>
+              <li><button type="button" class="text-btn" data-info="privacy">Privacy</button></li>
+              <li><button type="button" class="text-btn" data-info="terms">Terms of sale</button></li>
+              <li><button type="button" class="text-btn" data-info="credits">Photo credits</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <address class="foot-addr">
+        <img class="stamp" src="assets/img/oranges.jpg" width="1280" height="853" alt="" loading="lazy">
+        <a href="tel:+2347009720000">+234 700 972 0000</a>
+        <a href="mailto:hello@wsbsupermarket.ng">hello@wsbsupermarket.ng</a>
+        <a href="https://maps.google.com/?q=Awolowo+Avenue+Old+Bodija+Ibadan" target="_blank" rel="noopener">12 Awolowo Avenue, Old Bodija, Ibadan</a>
+        <a href="https://wa.me/2347009720000" target="_blank" rel="noopener">WhatsApp us</a>
+      </address>
+      <p class="imprint">© 2026 WSB Supermarket Ltd. Prices include VAT. Photographs via Wikimedia Commons, rawpixel and Flickr under open licences; <button type="button" class="text-btn" data-info="credits">see credits</button>.</p>
+    </div>
+    <p class="foot-name" aria-hidden="true">WSB Supermarket</p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+  <div class="drawer-head">
+    <h2 id="cart-title" class="h-card">Your cart</h2>
+    <button class="icon-btn" type="button" data-close aria-label="Close cart"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="drawer-body">
+    <div class="receipt cart-receipt" data-tear="bottom">
+      <p class="r-store"><strong>WSB Supermarket</strong><br><span id="cart-date"></span></p>
+      <div class="free-bar" id="free-bar"></div>
+      <ul class="cart-lines" id="cart-lines"></ul>
+      <div class="cart-empty" id="cart-empty">
+        <p>Your cart is empty.</p>
+        <a class="btn btn-primary" href="#/shop" data-close>Start shopping</a>
+      </div>
+      <div id="cart-foot">
+        <div class="r-dots" aria-hidden="true"></div>
+        <dl class="totals" id="cart-totals"></dl>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-foot" id="drawer-foot">
+    <a class="btn btn-primary btn-bar" href="#/checkout" id="to-checkout">Checkout</a>
+  </div>
+</aside>
+
+<!-- Product quick view -->
+<dialog class="modal product-modal" id="product-modal" aria-labelledby="pm-name">
+  <button class="icon-btn modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <div class="pm-grid">
+    <div class="pm-img"><img id="pm-img" alt="" width="800" height="800"></div>
+    <div class="pm-info">
+      <p class="pm-aisle" id="pm-aisle"></p>
+      <h2 id="pm-name" class="h-card"></h2>
+      <p class="pm-unit" id="pm-unit"></p>
+      <p class="pm-price" id="pm-price"></p>
+      <p id="pm-desc"></p>
+      <div class="pm-buy">
+        <div class="stepper" id="pm-stepper">
+          <button type="button" data-step="-1" aria-label="Decrease quantity">−</button>
+          <output id="pm-qty" aria-live="polite">1</output>
+          <button type="button" data-step="1" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn btn-primary" type="button" id="pm-add">Add to cart</button>
+      </div>
+      <ul class="pm-facts">
+        <li>Delivered today if you order before 2pm</li>
+        <li>Not right? We refund or replace it at the door</li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+<!-- Account -->
+<dialog class="modal small-modal" id="account-modal" aria-labelledby="acc-title">
+  <button class="icon-btn modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <h2 id="acc-title" class="h-card">Your details</h2>
+  <p>Save your name, phone and area on this device and checkout fills them in for you.</p>
+  <form id="acc-form" novalidate>
+    <div class="field"><label for="acc-name">Full name</label><input id="acc-name" autocomplete="name"></div>
+    <div class="field"><label for="acc-phone">Phone number</label><input id="acc-phone" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="acc-zone">Area</label><select id="acc-zone" class="select"></select></div>
+    <button class="btn btn-primary btn-bar" type="submit">Save details</button>
+    <button class="text-btn" type="button" id="acc-forget">Forget my details</button>
+  </form>
+</dialog>
+
+<!-- Help and policy pages -->
+<dialog class="modal info-modal" id="info-modal" aria-labelledby="info-title">
+  <button class="icon-btn modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <h2 id="info-title" class="h-card"></h2>
+  <div id="info-body" class="info-body"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/credits.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

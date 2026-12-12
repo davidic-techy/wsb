@@ -1,0 +1,1970 @@
+{
+ "url": "index.html",
+ "at": "2026-12-12T23:18:06.351Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.81,
+    0.61,
+    0.5,
+    0.63,
+    0.74,
+    0.69,
+    0.64,
+    0.8,
+    0.42,
+    0.67,
+    0.59
+   ],
+   "motion": {
+    "elements": 54,
+    "css": 2,
+    "transitions": 52,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9417,
+     "screens": 10.5,
+     "words": 956,
+     "img": 32,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 15,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-market.jpg",
+      "tomatoes-close.jpg",
+      "tomatoes.jpg",
+      "peppers.jpg",
+      "plantain.jpg",
+      "oranges.jpg",
+      "chicken.jpg",
+      "eggs.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "chars": 23,
+     "lines": 2,
+     "size": 84,
+     "vw": 5.8,
+     "font": "General Sans",
+     "weight": 700,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.37,
+     "top": 263,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "lines": 2,
+     "size": 84,
+     "font": "General Sans"
+    },
+    "headings": [
+     {
+      "text": "Your market, delivered.",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 84,
+      "vw": 5.8,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.37,
+      "top": 263,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Shop by aisle",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 1640,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Popular this week",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 2489,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Market box",
+      "words": 2,
+      "chars": 10,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 3819,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Pantry week",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 4094,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "₦18,500",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 4107,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Best sellers",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 4654,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Special offers",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 6373,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From our shelves to your door",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 7319,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get the offers first",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 31,
+      "vw": 2.2,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "right",
+      "widthRatio": 0.35,
+      "top": 8316,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Thank you for shopping at WSB.",
+      "words": 6,
+      "chars": 30,
+      "lines": 1,
+      "size": 31,
+      "vw": 2.2,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 8792,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "WSB Supermarket",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 167,
+      "vw": 11.6,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 9263,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 4,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "General Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      15,
+      19,
+      26,
+      31,
+      64,
+      84,
+      167
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "General Sans",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.3
+     },
+     "measureChars": 61,
+     "max": {
+      "size": 167,
+      "vw": 11.6,
+      "font": "General Sans",
+      "text": "WSB Supermarket"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.17,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 116,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#14432a",
+       "top": 116,
+       "hsl": {
+        "h": 148,
+        "s": 0.54,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f2f5ef",
+       "top": 4512,
+       "hsl": {
+        "h": 90,
+        "s": 0.23,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#102418",
+       "share": 0.65
+      },
+      {
+       "color": "#465a4c",
+       "share": 0.11
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      },
+      {
+       "color": "#eef3ea",
+       "share": 0.08
+      },
+      {
+       "color": "#8a9a8e",
+       "share": 0.05
+      }
+     ],
+     "button": {
+      "bg": "#17613a",
+      "hsl": {
+       "h": 148,
+       "s": 0.62,
+       "l": 0.24
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 36,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "₦0 0",
+      "Start shopping"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 20,
+     "squareMedia": 15,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 6798
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.91
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 76,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "general sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 9417,
+    "margins": {
+     "left": 44,
+     "right": 44
+    },
+    "sections": [
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 116,
+      "height": 8540,
+      "words": 786,
+      "media": 14,
+      "middle": 0,
+      "heading": {
+       "text": "Your market,",
+       "size": 84,
+       "tag": "h1"
+      },
+      "left": 44,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 44,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "footer#contact.footer",
+      "tag": "footer",
+      "top": 8656,
+      "height": 760,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Thank you for shopping at WSB.",
+       "size": 31,
+       "tag": "p"
+      },
+      "left": 44,
+      "right": 22,
+      "textLeft": 44,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Your market, delivered.",
+      "size": 84,
+      "top": 263,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 44,
+      "n": 11
+     },
+     {
+      "x": 164,
+      "n": 3
+     },
+     {
+      "x": 93,
+      "n": 2
+     },
+     {
+      "x": 224,
+      "n": 2
+     },
+     {
+      "x": 905,
+      "n": 2
+     },
+     {
+      "x": 779,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.62,
+    0.36,
+    0.54,
+    0.58,
+    0.66,
+    0.34,
+    0.83,
+    0.6,
+    0.62,
+    0.66,
+    0.56
+   ],
+   "motion": {
+    "elements": 49,
+    "css": 2,
+    "transitions": 47,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10909,
+     "screens": 10.7,
+     "words": 840,
+     "img": 32,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 17,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-market.jpg",
+      "tomatoes.jpg",
+      "peppers.jpg",
+      "plantain.jpg",
+      "oranges.jpg",
+      "chicken.jpg",
+      "eggs.jpg",
+      "bread.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "chars": 23,
+     "lines": 2,
+     "size": 60.7,
+     "vw": 7.9,
+     "font": "General Sans",
+     "weight": 700,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.75,
+     "top": 327,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "lines": 2,
+     "size": 60.7,
+     "font": "General Sans"
+    },
+    "headings": [
+     {
+      "text": "Your market, delivered.",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 60.7,
+      "vw": 7.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 327,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Shop by aisle",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 1494,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Popular this week",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 2453,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Market box",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 3933,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "₦18,500",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 4128,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Pantry week",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.34,
+      "top": 4333,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Best sellers",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 4917,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Special offers",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.64,
+      "top": 6993,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From our shelves to your door",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 7981,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get the offers first",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 9585,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Thank you for shopping at WSB.",
+      "words": 6,
+      "chars": 30,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 10048,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "WSB Supermarket",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 89.1,
+      "vw": 11.6,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 10827,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 4,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "General Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      18,
+      22,
+      27,
+      45,
+      61,
+      89
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "General Sans",
+      "size": 18,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.3
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 89.1,
+      "vw": 11.6,
+      "font": "General Sans",
+      "text": "WSB Supermarket"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.19,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 169,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#14432a",
+       "top": 169,
+       "hsl": {
+        "h": 148,
+        "s": 0.54,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f2f5ef",
+       "top": 4305,
+       "hsl": {
+        "h": 90,
+        "s": 0.23,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#102418",
+       "share": 0.66
+      },
+      {
+       "color": "#465a4c",
+       "share": 0.12
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#eef3ea",
+       "share": 0.09
+      },
+      {
+       "color": "#8a9a8e",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#17613a",
+      "hsl": {
+       "h": 148,
+       "s": 0.62,
+       "l": 0.24
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 32,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "₦0 0",
+      "Start shopping"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 20,
+     "squareMedia": 14,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.86
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 129,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "general sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10909,
+    "margins": {
+     "left": 25,
+     "right": 25
+    },
+    "sections": [
+     {
+      "sel": "header#top.nav",
+      "tag": "header",
+      "top": 40,
+      "height": 129,
+      "words": 3,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 25,
+      "right": 25,
+      "textLeft": 25,
+      "textRight": 75,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 169,
+      "height": 9743,
+      "words": 678,
+      "media": 16,
+      "middle": 0,
+      "heading": {
+       "text": "Your market,",
+       "size": 61,
+       "tag": "h1"
+      },
+      "left": 25,
+      "right": 25,
+      "textLeft": 25,
+      "textRight": 25,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#contact.footer",
+      "tag": "footer",
+      "top": 9912,
+      "height": 997,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Thank you for shopping at WSB.",
+       "size": 27,
+       "tag": "p"
+      },
+      "left": 25,
+      "right": 11,
+      "textLeft": 25,
+      "textRight": 11,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Your market, delivered.",
+      "size": 61,
+      "top": 327,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 25,
+      "n": 12
+     },
+     {
+      "x": 89,
+      "n": 3
+     },
+     {
+      "x": 53,
+      "n": 2
+     },
+     {
+      "x": 137,
+      "n": 2
+     },
+     {
+      "x": 412,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.64,
+    0.49,
+    0.34,
+    0.66,
+    0.63,
+    0.92,
+    0.59,
+    0.45,
+    0.89,
+    0.66,
+    0.72,
+    0.61
+   ],
+   "motion": {
+    "elements": 48,
+    "css": 2,
+    "transitions": 46,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 11469,
+     "screens": 13.6,
+     "words": 838,
+     "img": 32,
+     "video": 0,
+     "canvas": 0,
+     "svg": 7,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 14,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "hero-market.jpg",
+      "tomatoes.jpg",
+      "peppers.jpg",
+      "plantain.jpg",
+      "oranges.jpg",
+      "chicken.jpg",
+      "eggs.jpg",
+      "bread.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "chars": 23,
+     "lines": 2,
+     "size": 42.9,
+     "vw": 11,
+     "font": "General Sans",
+     "weight": 700,
+     "tracking": -0.035,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.83,
+     "top": 305,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Your market, delivered.",
+     "words": 3,
+     "lines": 2,
+     "size": 42.9,
+     "font": "General Sans"
+    },
+    "headings": [
+     {
+      "text": "Your market, delivered.",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 42.9,
+      "vw": 11,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.035,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 305,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Shop by aisle",
+      "words": 3,
+      "chars": 13,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1626,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Popular this week",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.72,
+      "top": 2544,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Market box",
+      "words": 2,
+      "chars": 10,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 4550,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "₦18,500",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 4727,
+      "tag": "strong",
+      "kind": "statement"
+     },
+     {
+      "text": "Pantry week",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 5140,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Best sellers",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.72,
+      "top": 5514,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Special offers",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 7438,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From our shelves to your door",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 34.1,
+      "vw": 8.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 8415,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Get the offers first",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.08,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 10002,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Thank you for shopping at WSB.",
+      "words": 6,
+      "chars": 30,
+      "lines": 2,
+      "size": 26,
+      "vw": 6.7,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.025,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 10485,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "WSB Supermarket",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "General Sans",
+      "weight": 700,
+      "tracking": -0.05,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 11424,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 4,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "General Sans",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      17,
+      18,
+      20,
+      26,
+      34,
+      43,
+      48
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "General Sans",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10
+     },
+     "measureChars": 36,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "General Sans",
+      "text": "WSB Supermarket"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.19,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#ffffff",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0,
+      "l": 1
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 211,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#14432a",
+       "top": 211,
+       "hsl": {
+        "h": 148,
+        "s": 0.54,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f2f5ef",
+       "top": 4888,
+       "hsl": {
+        "h": 90,
+        "s": 0.23,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#102418",
+       "share": 0.66
+      },
+      {
+       "color": "#465a4c",
+       "share": 0.12
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.09
+      },
+      {
+       "color": "#eef3ea",
+       "share": 0.09
+      },
+      {
+       "color": "#8a9a8e",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#17613a",
+      "hsl": {
+       "h": 148,
+       "s": 0.62,
+       "l": 0.24
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 32,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "0",
+      "Start shopping"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 20,
+     "squareMedia": 6,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.78
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 128,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "general sans"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 11469,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "header#top.nav",
+      "tag": "header",
+      "top": 83,
+      "height": 128,
+      "words": 1,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 330,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "main#main",
+      "tag": "main",
+      "top": 211,
+      "height": 10138,
+      "words": 675,
+      "media": 13,
+      "middle": 0,
+      "heading": {
+       "text": "Your market,",
+       "size": 43,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#contact.footer",
+      "tag": "footer",
+      "top": 10349,
+      "height": 1120,
+      "words": 87,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Thank you for shopping at WSB.",
+       "size": 26,
+       "tag": "p"
+      },
+      "left": 16,
+      "right": 0,
+      "textLeft": 16,
+      "textRight": 0,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Your market, delivered.",
+      "size": 43,
+      "top": 305,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 11
+     },
+     {
+      "x": 40,
+      "n": 6
+     },
+     {
+      "x": 56,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 20,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\wsb\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\wsb\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\wsb\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\wsb\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\wsb\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\wsb\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\wsb\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\wsb\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\wsb\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\wsb\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
